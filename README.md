@@ -1,5 +1,5 @@
 # Campus Lockdown
-CYSE 130 final project prototype. Repository owner: miladinfocus. AI-assisted implementation.
+CYSE 130 final project prototype. Repository owner: miladinfocus.
 
 ## Run
 Install Python 3, open a terminal in this folder and run `python3 main.py`. Use numbered choices. No third-party packages are needed.
